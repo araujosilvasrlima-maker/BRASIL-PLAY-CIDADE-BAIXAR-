@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Brasil Play Cidade Baixa</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(270deg, #020617, #020617, #0f172a);
+    background-size: 600% 600%;
+    animation: bg 10s ease infinite;
+    color: #fff;
+    text-align: center;
+}
+
+@keyframes bg {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+header {
+    padding: 40px 15px;
+}
+
+h1 {
+    font-size: 2.3em;
+    color: #22c55e;
+    text-shadow: 0 0 20px #22c55e;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #22c55e; }
+    to { text-shadow: 0 0 30px #22c55e; }
+}
+
+.subtitle {
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+.btn {
+    display: block;
+    margin: 15px auto;
+    padding: 15px;
+    width: 85%;
+    max-width: 320px;
+    border-radius: 12px;
+    background: #22c55e;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 20px #22c55e;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.box {
+    background: rgba(15, 23, 42, 0.9);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px #000;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}
+
+.ip {
+    font-size: 1.2em;
+    color: #22c55e;
+}
+
+.copy {
+    margin-top: 10px;
+    background: #38bdf8;
+    padding: 10px;
+    border-radius: 10px;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    margin: 30px 10px;
+    font-size: 0.9em;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BRASIL PLAY CIDADE BAIXA</h1>
+    <p class="subtitle">Servidor SA-MP | PC & Mobile</p>
+
+    <a class="btn" href="#">🔽 BAIXAR SA-MP</a>
+    <a class="btn" href="https://discord.gg/6VrABRumj">💬 ENTRAR NO DISCORD</a>
+</header>
+
+<div class="box">
+    <h2>🎮 CONECTAR</h2>
+    <p class="ip" id="ip">168.222.251.98:2315</p>
+    <div class="copy" onclick="copiarIP()">📋 COPIAR IP</div>
+</div>
+
+<div class="box">
+    <h2>👑 EQUIPE</h2>
+    <p>Dono do Servidor: The urso e Lucas</p>
+    <p>Dono do Site: The urso e Lucas</p>
+    <p>Dono da Comunidade: The urso e Lucas</p>
+</div>
+
+<div class="box">
+    <h2>📲 CONTATO</h2>
+    <p>WhatsApp: 63 99133-9941</p>
+</div>
+
+<footer>
+    © 2026 - Brasil Play Cidade Baixa  
+</footer>
+
+<script>
+function copiarIP() {
+    navigator.clipboard.writeText("168.222.251.98:2315");
+    alert("IP COPIADO COM SUCESSO!");
+}
+</script>
+
+</body>
+</html>
